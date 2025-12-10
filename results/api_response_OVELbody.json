@@ -1,0 +1,7 @@
+{
+  "statusCode": 200,
+  "statusMessage": "OK",
+  "body": {
+    "status_message": "current user id is not the author of the conversation"
+  }
+}

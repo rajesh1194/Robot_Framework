@@ -1,0 +1,4 @@
+base_url,endpoint,access_token,json_file
+https://api.festo.com/it/services/bigdata/bdai_virtual_assistant_link/v1,/chat,dW1D6YKVGQktmPyAL4kGnGKe0Gq9tPCA,VTUXbody
+https://api.festo.com/it/services/bigdata/bdai_virtual_assistant_link/v1,/chat,dW1D6YKVGQktmPyAL4kGnGKe0Gq9tPCA,OVELbody
+https://api.festo.com/it/services/bigdata/bdai_virtual_assistant_link/v1,/chat,dW1D6YKVGQktmPyAL4kGnGKe0Gq9tPCA,assembly_construction_body

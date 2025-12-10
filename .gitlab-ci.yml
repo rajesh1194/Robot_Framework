@@ -1,0 +1,22 @@
+stages:
+  - robot_tests
+ 
+#image:  marketsquare/robotframework-browser
+image:  marketsquare/robotframework-browser:latest
+ 
+run-robot-tests:
+  stage: robot_tests
+  script:
+    - rfbrowser init
+
+    - robot --outputdir results tests/tc_festo_virtual_assistant.robot
+    #- robot --outputdir results tests/tc_denodo_login.robot
+ 
+  artifacts:
+    paths:
+      - results/
+    when: always
+  tags:
+    - linux
+    - aws
+ 
