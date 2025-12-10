@@ -1,0 +1,27 @@
+{
+  "action": "next",
+  "conversation_id": "9876543-abcd-efgh-ijkl-1234567890ab",
+  "parent_id": null,
+  "message": {
+    "message_id": 1,
+    "author": {
+      "role": "user"
+    },
+    "content": {
+      "type": "text",
+      "parts": [
+        "I have a production setup in which I want to position an assembly construction that should smoothly transition in a linear way from A to B with low acceleration and medium mass moment of intertia ratio. I don't want to use a gearbox and would prefer to have a Servo motor in my application. Ideally the motor should be positioned in axial direction. Acceleration should be 0.25. Can you recommend a solution for this setup?"
+      ]
+    },
+    "metadata": {
+      "model": "gpt-4o"
+    },
+    "status": "finished",
+    "end_turn": false,
+    "language": "en"
+  },
+  "model": "gpt-4o",
+  "mode": "assistant",
+  "timezone_offset": -120,
+  "user_id": "<user_id>@festo.com"
+}

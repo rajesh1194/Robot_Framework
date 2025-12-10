@@ -1,0 +1,37 @@
+{"level":30,"time":"2025-12-08T05:30:35.814Z","pid":5644,"hostname":"CIN3046590","msg":"Listening on 127.0.0.1:65168"}
+{"level":30,"time":"2025-12-08T05:30:35.957Z","pid":5644,"hostname":"CIN3046590","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-12-08T05:30:36.347Z","pid":5644,"hostname":"CIN3046590","msg":"Adding browser to stack: chromium, version: 142.0.3595.76"}
+{"level":30,"time":"2025-12-08T05:30:36.347Z","pid":5644,"hostname":"CIN3046590","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-12-08T05:30:36.347Z","pid":5644,"hostname":"CIN3046590","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-12-08T05:30:36.400Z","pid":5644,"hostname":"CIN3046590","msg":"Start of node method newContext"}
+{"level":30,"time":"2025-12-08T05:30:36.400Z","pid":5644,"hostname":"CIN3046590","msg":"Creating new context with options: {\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}}"}
+{"level":30,"time":"2025-12-08T05:30:36.400Z","pid":5644,"hostname":"CIN3046590","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@73836b4e0927f73b64e28c49778e156c\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=97f640e4-dc88-4688-b099-0adc7c387669\"}"}
+{"level":30,"time":"2025-12-08T05:30:36.400Z","pid":5644,"hostname":"CIN3046590","msg":"Trace file: "}
+{"level":30,"time":"2025-12-08T05:30:36.459Z","pid":5644,"hostname":"CIN3046590","msg":"Setting default timeout for context context=ca9bc718-ed13-458b-bd93-4a4ffdb0e93d to 10000"}
+{"level":30,"time":"2025-12-08T05:30:36.460Z","pid":5644,"hostname":"CIN3046590","msg":"Changed active context: context=ca9bc718-ed13-458b-bd93-4a4ffdb0e93d"}
+{"level":30,"time":"2025-12-08T05:30:36.460Z","pid":5644,"hostname":"CIN3046590","msg":"End of node method newContext"}
+{"level":30,"time":"2025-12-08T05:30:36.474Z","pid":5644,"hostname":"CIN3046590","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-12-08T05:30:36.475Z","pid":5644,"hostname":"CIN3046590","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@73836b4e0927f73b64e28c49778e156c\"},\"headless\":false,\"_contextStack\":[{\"id\":\"context=ca9bc718-ed13-458b-bd93-4a4ffdb0e93d\",\"c\":{\"_type\":\"BrowserContext\",\"_guid\":\"browser-context@be351f8ab33c8229a2c34ae6fea3b56f\"},\"pageStack\":[],\"options\":{\"acceptDownloads\":true,\"bypassCSP\":false,\"forcedColors\":\"none\",\"ignoreHTTPSErrors\":false,\"javaScriptEnabled\":true,\"offline\":false,\"reducedMotion\":\"no-preference\",\"serviceWorkers\":\"allow\",\"viewport\":{\"width\":1280,\"height\":720}},\"traceFile\":\"\"}],\"id\":\"browser=97f640e4-dc88-4688-b099-0adc7c387669\"}"}
+{"level":30,"time":"2025-12-08T05:30:36.813Z","pid":5644,"hostname":"CIN3046590","msg":"Video path: undefined"}
+{"level":30,"time":"2025-12-08T05:30:36.813Z","pid":5644,"hostname":"CIN3046590","msg":"Changed active page"}
+{"level":30,"time":"2025-12-08T05:30:36.834Z","pid":5644,"hostname":"CIN3046590","msg":"End of node method newPage"}
+{"level":30,"time":"2025-12-08T05:30:36.852Z","pid":5644,"hostname":"CIN3046590","msg":"Start of node method goTo"}
+{"level":30,"time":"2025-12-08T05:30:39.961Z","pid":5644,"hostname":"CIN3046590","msg":"End of node method goTo"}
+{"level":30,"time":"2025-12-08T05:35:39.984Z","pid":5644,"hostname":"CIN3046590","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-08T05:35:39.993Z","pid":5644,"hostname":"CIN3046590","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-08T05:35:39.996Z","pid":5644,"hostname":"CIN3046590","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-08T05:35:39.998Z","pid":5644,"hostname":"CIN3046590","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-08T05:35:40.000Z","pid":5644,"hostname":"CIN3046590","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-08T05:35:40.003Z","pid":5644,"hostname":"CIN3046590","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-08T05:35:40.008Z","pid":5644,"hostname":"CIN3046590","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-08T05:35:40.010Z","pid":5644,"hostname":"CIN3046590","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-08T05:35:40.016Z","pid":5644,"hostname":"CIN3046590","msg":"Changed active context: context=ca9bc718-ed13-458b-bd93-4a4ffdb0e93d"}
+{"level":30,"time":"2025-12-08T05:35:40.016Z","pid":5644,"hostname":"CIN3046590","msg":"Changing current active page: page=4028c96e-7de9-4686-b681-d84697e1b9ca"}
+{"level":30,"time":"2025-12-08T05:35:40.016Z","pid":5644,"hostname":"CIN3046590","msg":"Changed active page"}
+{"level":30,"time":"2025-12-08T05:35:40.030Z","pid":5644,"hostname":"CIN3046590","msg":"Start of node method closeContext"}
+{"level":30,"time":"2025-12-08T05:35:40.044Z","pid":5644,"hostname":"CIN3046590","msg":"Removed page=99818ba5-3e23-49cf-8241-f518107b80aa from context=ca9bc718-ed13-458b-bd93-4a4ffdb0e93d page stack"}
+{"level":30,"time":"2025-12-08T05:35:40.065Z","pid":5644,"hostname":"CIN3046590","msg":"End of node method closeContext"}
+{"level":30,"time":"2025-12-08T05:35:40.073Z","pid":5644,"hostname":"CIN3046590","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-08T05:35:40.073Z","pid":5644,"hostname":"CIN3046590","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-12-08T05:35:40.146Z","pid":5644,"hostname":"CIN3046590","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-12-08T05:35:40.529Z","pid":5644,"hostname":"CIN3046590","msg":"End of node method closeAllBrowsers"}

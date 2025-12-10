@@ -1,0 +1,7 @@
+*.pyc
+
+# HTML Reports
+*.html
+*.xml
+*.log
+*.png

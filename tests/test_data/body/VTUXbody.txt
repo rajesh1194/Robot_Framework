@@ -1,0 +1,27 @@
+{
+  "action": "next",
+  "conversation_id": "9876543-abcd-efgh-ijkl-1234567890ab",
+  "parent_id": null,
+  "message": {
+    "message_id": 1,
+    "author": {
+      "role": "user"
+    },
+    "content": {
+      "type": "text",
+      "parts": [
+        "How can I replace the air filter in an OVEL vacuum generator?"
+      ]
+    },
+    "metadata": {
+      "model": "gpt-4o"
+    },
+    "status": "finished",
+    "end_turn": false,
+    "language": "en"
+  },
+  "model": "gpt-4o",
+  "mode": "assistant",
+  "timezone_offset": -120,
+  "user_id": "in0jnyk@festo.com"
+}
